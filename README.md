@@ -17,7 +17,7 @@ I add AI features to existing web and mobile apps. My recent work includes suppo
 
 Use sample data. The AI demos share usage limits.
 
-## Working together
+## Available for remote freelance projects
 
 I can integrate one feature into an existing TypeScript app, including the UI, server-side API calls, error handling, and tests. I work in English and Korean and prefer written updates.
 
