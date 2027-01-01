@@ -1,19 +1,27 @@
-# Ryan Lee
+# Ryan Lee · Software engineer in Seoul
 
-Software engineer in Seoul. I build web and mobile apps, integrate AI into existing products, and automate document workflows.
+I add AI features to existing web and mobile apps. My recent work includes support answers with verifiable quotes, receipt extraction with human review, and on-device exercise tracking.
 
-[Portfolio](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/) · [Discuss a project on Fiverr](https://www.fiverr.com/s/lr3GGbb)
+**Tools:** TypeScript, Python, Cloudflare Workers, MediaPipe, and PyTorch.
 
-## Try my work
+[Live portfolio](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/) · [Discuss a project on Fiverr](https://www.fiverr.com/s/lr3GGbb)
 
-| Project | What to try |
-| --- | --- |
-| [Source Desk](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/desk) | Ask whether a personalized item can be returned. Check the answer against the highlighted policy. [How citations work](projects/source-desk.md) |
-| [Ledger Lens](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/ledger) | Extract a sample receipt, change the tax, and see whether the numbers still add up. [Test cases](projects/ledger-lens.md) |
-| [Brief Lab](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/studio) | Give three AI agents the same checkout bug. Compare their product, engineering, and testing plans. |
-| [Ollie](https://ollie-try.dochsuri-remoteswitch.workers.dev/en/) | Try a short workout check-in or explore the meal photo diary. [Design decisions](projects/ollie.md) |
+## Try a workflow
 
-The AI demos have shared usage limits. Please use sample data.
+| If your team needs to… | Try this demo | How it works |
+| --- | --- | --- |
+| Answer support questions from a policy | [Source Desk](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/desk) — Ask whether the 30-day return policy covers personalized items. Check the highlighted exception. | [Citation checks](projects/source-desk.md) |
+| Turn receipts into reviewable data | [Ledger Lens](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/ledger) — Extract seven fields, edit the tax, then review the totals before CSV export. | [Validation tests](projects/ledger-lens.md) |
+| Add coaching or photo logging to a fitness app | [Ollie](https://ollie-try.dochsuri-remoteswitch.workers.dev/en/) — Compare the first workout suggestion when you're in bed and when you're standing. | [Product decisions](projects/ollie.md) |
+| Coordinate multiple AI agents | [Brief Lab](https://ryan-lee-workbench.dochsuri-remoteswitch.workers.dev/studio) — Give three agents one checkout bug and compare the product, engineering, and QA plans. | [Parallel review](projects/brief-lab.md) |
+
+Use sample data. The AI demos share usage limits.
+
+## Working together
+
+I can integrate one feature into an existing TypeScript app, including the UI, server-side API calls, error handling, and tests. I work in English and Korean and prefer written updates.
+
+To scope a first milestone, send the current stack, one anonymized example, and the result your user should see.
 
 ## Selected code
 
